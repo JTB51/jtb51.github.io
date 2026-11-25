@@ -471,3 +471,48 @@ h3 { margin-top: 0; line-height: 1.25; }
     box-shadow: none;
   }
 }
+
+.project-card {
+  transition: border-color 180ms ease, background-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.project-card h3 {
+  font-weight: 600;
+}
+
+.project-card:hover,
+.project-card:focus-within {
+  border-color: var(--accent);
+  background-color: var(--surface);
+  box-shadow: 0 0 0 2px rgb(56 189 248 / 18%);
+}
+
+.project-card:hover h3,
+.project-card:focus-within h3 {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.project-card h3 a:hover,
+.project-card h3 a:focus-visible {
+  text-decoration: underline;
+}
+
+.project-card {
+  position: relative;
+  isolation: isolate;
+}
+
+.project-card h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  cursor: pointer;
+}
+
+.project-card .project-link {
+  position: relative;
+  z-index: 2;
+}

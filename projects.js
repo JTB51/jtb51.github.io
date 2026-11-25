@@ -22,4 +22,13 @@
   The link is optional. Remove that line if the project has no public page.
 */
 
-const portfolioProjects = [];
+const portfolioProjects = [
+  {
+    title: "Wind-Up Boat Teardown",
+    description: "For my first ME 1212 project, I tested and disassembled a wind-up toy boat to see how its spring and gears drive the propeller. I made dimensioned hand drawings of four components and recommended changes to make the gearbox easier to remove.",
+    image: "assets/images/projects/wind-up-boat.jpg",
+    imageAlt: "Assembled wind-up toy boat with a white hull, red deck, and blue cabin",
+    skills: ["Mechanical Teardown", "Technical Drawing", "Dimensioning"],
+    link: "assets/documents/wind-up-boat-teardown.pdf"
+  }
+];

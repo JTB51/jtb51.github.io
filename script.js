@@ -35,7 +35,18 @@ if (Array.isArray(portfolioProjects) && portfolioProjects.length > 0) {
     content.className = 'project-content';
 
     const title = document.createElement('h3');
-    title.textContent = project.title;
+    const projectUrl = project.link ?? project.links?.[0]?.href;
+
+      if (projectUrl) {
+        const titleLink = document.createElement("a");
+        titleLink.href = projectUrl;
+        titleLink.target = "_blank";
+        titleLink.rel = "noopener noreferrer";
+        titleLink.textContent = project.title;
+        title.append(titleLink);
+      } else {
+        title.textContent = project.title;
+      }
 
     const description = document.createElement('p');
     description.textContent = project.description;
