@@ -30,5 +30,13 @@ const portfolioProjects = [
     imageAlt: "Assembled wind-up toy boat with a white hull, red deck, and blue cabin",
     skills: ["Mechanical Teardown", "Technical Drawing", "Dimensioning"],
     link: "assets/documents/wind-up-boat-teardown.pdf"
-  }
-];
+  },
+  {
+    title: "Handheld Vacuum Reverse Engineering",
+    description: "Our six-person ME 1212 team reverse engineered a handheld car vacuum. I modeled the motor and printed circuit board in Autodesk Fusion and helped analyze the electromechanical system.",
+    image: "assets/images/projects/Assembly.jpg",
+    imageAlt: "Autodesk Fusion render of the assembled handheld car vacuum",
+    skills: ["Autodesk Fusion", "Reverse Engineering", "Technical Drawing"],
+    link: "vacuum.html"
+    }
+  ];

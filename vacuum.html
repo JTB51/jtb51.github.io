@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08111f">
+  <title>Vacuum Reverse Engineering | JT Burgoyne</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .vacuum-page { max-width: 900px; }
+    .vacuum-page h1 { font-size: clamp(2.25rem, 6vw, 4rem); }
+    .vacuum-section { margin-top: 3rem; }
+    .vacuum-section h2 { margin-bottom: 1rem; }
+    .vacuum-page video { display: block; width: 100%; border-radius: 12px; }
+    .motor-figure { margin: 1rem 0 0; }
+    .motor-figure img { width: min(100%, 400px); border-radius: 12px; }
+    .motor-figure figcaption { margin-top: 0.5rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Project Navigation">
+      <a class="brand" href="index.html">JT BURGOYNE<span>.</span></a>
+      <a href="index.html#projects">Back to Projects</a>
+    </nav>
+  </header>
+
+  <main class="section container vacuum-page">
+    <p class="eyebrow">ME 1212 · Group 3-10</p>
+    <h1>Handheld Vacuum Reverse Engineering<span>.</span></h1>
+    <p class="hero-description">
+      Our six-person team disassembled a handheld car vacuum and modeled
+      its components in Autodesk Fusion to understand how the motor,
+      airflow system, and housing work together.
+    </p>
+    <div class="button-row">
+      <a class="button button-primary"
+         href="assets/documents/RE%20Technical%20Report.pdf">View Team Report (PDF)</a>
+    </div>
+
+    <section class="vacuum-section">
+      <h2>My Contribution<span>.</span></h2>
+      <p>
+        I modeled the motor and printed circuit board in Fusion and wrote
+        the report introduction. I worked with Tyler Mann on the
+        electromechanical analysis and improvement proposal, and with
+        Jacob Eitmann on project management.
+      </p>
+      <p>
+        <strong>Project Team</strong><br>
+        JT Burgoyne, Tyler Mann, Paul Barbagallo, Jonathan Buford,
+        Jacob Eitmann, and Kaden Bolmon.
+      </p>
+    </section>
+
+    <section class="vacuum-section">
+      <h2>Exploded Assembly<span>.</span></h2>
+      <video controls playsinline preload="metadata"
+             poster="assets/images/projects/Assembly.jpg"
+             aria-label="Exploded view of the vacuum assembly">
+        <source src="assets/videos/Vaccuum%20Assembly%20%28Explosion%29.mp4"
+                type="video/mp4">
+      </video>
+    </section>
+
+    <section class="vacuum-section">
+      <h2>Motor Technical Drawing<span>.</span></h2>
+      <div class="button-row">
+        <a class="button button-secondary"
+           href="assets/documents/Motor%20Drawing.pdf">View Motor Drawing (PDF)</a>
+      </div>
+      <figure class="motor-figure">
+        <!-- For class submission, update the image path, alt text, and caption with the actual motor photo. -->
+        <img src="assets/images/projects/vacuum-motor-placeholder.png"
+             alt="Autodesk Fusion render of the vacuum motor">
+        <figcaption>Motor CAD Render (Temporary)</figcaption>
+      </figure>
+    </section>
+  </main>
+</body>
+</html>
